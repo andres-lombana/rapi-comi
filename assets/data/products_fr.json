@@ -1,0 +1,1066 @@
+[
+  {
+    "id": "avocat",
+    "name": "Avocat",
+    "aliases": ["avocats"],
+    "category": "vegetables",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "tomate",
+    "name": "Tomate",
+    "aliases": ["tomates"],
+    "category": "vegetables",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "tomate-cerise",
+    "name": "Tomate cerise",
+    "aliases": ["tomates cerises"],
+    "category": "vegetables",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "carotte",
+    "name": "Carotte",
+    "aliases": ["carottes"],
+    "category": "vegetables",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "pomme-terre",
+    "name": "Pomme de terre",
+    "aliases": ["pommes de terre", "patate", "patates"],
+    "category": "vegetables",
+    "defaultUnit": "kilogram"
+  },
+  {
+    "id": "oignon",
+    "name": "Oignon",
+    "aliases": ["oignons"],
+    "category": "vegetables",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "oignon-rouge",
+    "name": "Oignon rouge",
+    "aliases": ["oignons rouges"],
+    "category": "vegetables",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "ail",
+    "name": "Ail",
+    "aliases": ["gousse d'ail", "gousses d'ail"],
+    "category": "vegetables",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "echalote",
+    "name": "Échalote",
+    "aliases": ["échalotes"],
+    "category": "vegetables",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "courgette",
+    "name": "Courgette",
+    "aliases": ["courgettes", "zucchini"],
+    "category": "vegetables",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "aubergine",
+    "name": "Aubergine",
+    "aliases": ["aubergines"],
+    "category": "vegetables",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "poivron",
+    "name": "Poivron",
+    "aliases": ["poivrons", "poivron mix", "poivrons mix"],
+    "category": "vegetables",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "concombre",
+    "name": "Concombre",
+    "aliases": ["concombres"],
+    "category": "vegetables",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "brocoli",
+    "name": "Brocoli",
+    "aliases": ["brocolis"],
+    "category": "vegetables",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "chou-fleur",
+    "name": "Chou-fleur",
+    "aliases": ["chou fleur"],
+    "category": "vegetables",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "chou-blanc",
+    "name": "Chou blanc",
+    "aliases": ["chou"],
+    "category": "vegetables",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "poireau",
+    "name": "Poireau",
+    "aliases": ["poireaux"],
+    "category": "vegetables",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "champignon",
+    "name": "Champignon de Paris",
+    "aliases": ["champignon", "champignons"],
+    "category": "vegetables",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "epinards",
+    "name": "Épinards",
+    "aliases": ["épinard"],
+    "category": "vegetables",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "salade",
+    "name": "Salade verte",
+    "aliases": ["salade", "laitue"],
+    "category": "vegetables",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "celeri",
+    "name": "Céleri",
+    "aliases": ["céleri branche", "céleri rave"],
+    "category": "vegetables",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "haricot-vert",
+    "name": "Haricot vert",
+    "aliases": ["haricots verts"],
+    "category": "vegetables",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "petit-pois",
+    "name": "Petit pois",
+    "aliases": ["petits pois"],
+    "category": "vegetables",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "mais",
+    "name": "Maïs",
+    "aliases": ["maïs à griller", "épi de maïs", "epis de mais"],
+    "category": "vegetables",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "potiron",
+    "name": "Potiron",
+    "aliases": ["courge", "citrouille"],
+    "category": "vegetables",
+    "defaultUnit": "kilogram"
+  },
+  {
+    "id": "citron",
+    "name": "Citron",
+    "aliases": ["citrons"],
+    "category": "vegetables",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "pomme",
+    "name": "Pomme",
+    "aliases": ["pommes"],
+    "category": "vegetables",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "banane",
+    "name": "Banane",
+    "aliases": ["bananes"],
+    "category": "vegetables",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "orange",
+    "name": "Orange",
+    "aliases": ["oranges"],
+    "category": "vegetables",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "fraise",
+    "name": "Fraise",
+    "aliases": ["fraises"],
+    "category": "vegetables",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "peche",
+    "name": "Pêche",
+    "aliases": ["pêches", "pêche jaune", "pêche blanche"],
+    "category": "vegetables",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "peche-plate",
+    "name": "Pêche plate",
+    "aliases": ["pêches plates"],
+    "category": "vegetables",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "nectarine",
+    "name": "Nectarine",
+    "aliases": ["nectarines"],
+    "category": "vegetables",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "abricot",
+    "name": "Abricot",
+    "aliases": ["abricots"],
+    "category": "vegetables",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "melon",
+    "name": "Melon",
+    "aliases": ["melon canari"],
+    "category": "vegetables",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "pasteque",
+    "name": "Pastèque",
+    "aliases": ["pastèques"],
+    "category": "vegetables",
+    "defaultUnit": "kilogram"
+  },
+  {
+    "id": "raisin",
+    "name": "Raisin",
+    "aliases": ["raisin rosé", "raisin noir", "raisins"],
+    "category": "vegetables",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "cerise",
+    "name": "Cerise",
+    "aliases": ["cerises"],
+    "category": "vegetables",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "filet-poulet",
+    "name": "Filet de poulet",
+    "aliases": ["filet poulet", "filets de poulet", "blanc de poulet", "brochettes de filet de poulet"],
+    "category": "meat",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "poulet-entier",
+    "name": "Poulet entier",
+    "aliases": ["poulet rôti"],
+    "category": "meat",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "cuisse-poulet",
+    "name": "Cuisse de poulet",
+    "aliases": ["cuisses de poulet", "grignottes de poulet"],
+    "category": "meat",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "dinde",
+    "name": "Dinde",
+    "aliases": ["filet de dinde", "escalope de dinde"],
+    "category": "meat",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "boeuf-hache",
+    "name": "Bœuf haché",
+    "aliases": ["boeuf haché", "viande hachée", "steak haché"],
+    "category": "meat",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "boeuf-morceau",
+    "name": "Bœuf à mijoter",
+    "aliases": ["boeuf bourguignon", "viande de boeuf", "morceaux de bœuf"],
+    "category": "meat",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "cote-boeuf",
+    "name": "Côte de bœuf",
+    "aliases": ["basse côte de bœuf", "cote de boeuf", "basse cote de boeuf"],
+    "category": "meat",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "porc",
+    "name": "Porc",
+    "aliases": ["viande de porc"],
+    "category": "meat",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "filet-porc",
+    "name": "Filet de porc",
+    "aliases": ["rôti de filet de porc", "roti de filet de porc"],
+    "category": "meat",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "cote-porc",
+    "name": "Côte de porc",
+    "aliases": ["côtes de porc", "cote de porc", "cotes de porc"],
+    "category": "meat",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "ribs",
+    "name": "Travers de porc",
+    "aliases": ["barbecue ribs", "ribs", "ribs original"],
+    "category": "meat",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "lardons",
+    "name": "Lardons",
+    "aliases": ["lardon"],
+    "category": "meat",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "bacon",
+    "name": "Bacon",
+    "aliases": ["bacon fumé", "bacon fume"],
+    "category": "meat",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "jambon",
+    "name": "Jambon blanc",
+    "aliases": ["jambon", "jambon supérieur", "tranche de jambon"],
+    "category": "meat",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "des-jambon",
+    "name": "Dés de jambon",
+    "aliases": ["dés de jambon", "des de jambon"],
+    "category": "meat",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "saucisse",
+    "name": "Saucisse",
+    "aliases": ["saucisses"],
+    "category": "meat",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "saucisse-seche",
+    "name": "Saucisse sèche",
+    "aliases": ["saucisson", "spécialité de saucisse sèche"],
+    "category": "meat",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "chipolata",
+    "name": "Chipolata",
+    "aliases": ["chipolatas"],
+    "category": "meat",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "merguez",
+    "name": "Merguez",
+    "aliases": [],
+    "category": "meat",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "chorizo",
+    "name": "Chorizo",
+    "aliases": ["chorizos", "chorizo à griller", "chorizos à griller"],
+    "category": "meat",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "saumon",
+    "name": "Saumon",
+    "aliases": ["filet de saumon", "pavé de saumon", "saumon fumé"],
+    "category": "fish",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "cabillaud",
+    "name": "Cabillaud",
+    "aliases": ["filet de cabillaud", "morue fraîche"],
+    "category": "fish",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "colin",
+    "name": "Colin d'Alaska",
+    "aliases": ["filet de colin", "colin", "colin d alaska"],
+    "category": "fish",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "thon-boite",
+    "name": "Thon en boîte",
+    "aliases": ["thon conserve", "thon", "thon MSC"],
+    "category": "fish",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "crevette",
+    "name": "Crevette",
+    "aliases": ["crevettes", "crevettes cuites", "crevettes entières"],
+    "category": "fish",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "moule",
+    "name": "Moule",
+    "aliases": ["moules", "moules cuisinées"],
+    "category": "fish",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "bulot",
+    "name": "Bulot",
+    "aliases": ["bulots", "bulots cuits"],
+    "category": "fish",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "oeuf",
+    "name": "Œuf",
+    "aliases": ["oeuf", "œufs", "oeufs"],
+    "category": "dairy",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "lait",
+    "name": "Lait",
+    "aliases": ["lait de vache", "lait demi-écrémé"],
+    "category": "dairy",
+    "defaultUnit": "liter"
+  },
+  {
+    "id": "beurre",
+    "name": "Beurre",
+    "aliases": ["beurre doux", "beurre demi-sel"],
+    "category": "dairy",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "creme-fraiche",
+    "name": "Crème fraîche",
+    "aliases": ["crème", "creme fraiche", "crème liquide"],
+    "category": "dairy",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "yaourt",
+    "name": "Yaourt nature",
+    "aliases": ["yaourt", "yoghourt", "yaourts"],
+    "category": "dairy",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "yaourt-aromatise",
+    "name": "Yaourt aromatisé",
+    "aliases": ["yaourt saveur", "yaourt aux fruits"],
+    "category": "dairy",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "fromage-blanc",
+    "name": "Fromage blanc",
+    "aliases": ["faisselle"],
+    "category": "dairy",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "emmental",
+    "name": "Emmental râpé",
+    "aliases": ["fromage râpé", "gruyère râpé", "emmental rapé fondant"],
+    "category": "dairy",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "mozzarella",
+    "name": "Mozzarella",
+    "aliases": ["mozza"],
+    "category": "dairy",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "parmesan",
+    "name": "Parmesan",
+    "aliases": ["parmigiano"],
+    "category": "dairy",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "chevre",
+    "name": "Fromage de chèvre",
+    "aliases": ["chèvre", "chevre"],
+    "category": "dairy",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "cheddar",
+    "name": "Cheddar",
+    "aliases": ["cheddar du"],
+    "category": "dairy",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "comte",
+    "name": "Comté",
+    "aliases": ["fromage comté", "fromage comte"],
+    "category": "dairy",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "camembert",
+    "name": "Camembert",
+    "aliases": [],
+    "category": "dairy",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "feta",
+    "name": "Feta",
+    "aliases": ["fromage feta"],
+    "category": "dairy",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "riz",
+    "name": "Riz",
+    "aliases": ["riz blanc", "riz long", "riz basmati", "riz thaï"],
+    "category": "groceries",
+    "defaultUnit": "gram",
+    "keptInStock": true
+  },
+  {
+    "id": "pates",
+    "name": "Pâtes",
+    "aliases": ["pates", "pasta"],
+    "category": "groceries",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "tortelloni",
+    "name": "Tortelloni",
+    "aliases": ["tortelloni pesto"],
+    "category": "groceries",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "semoule",
+    "name": "Semoule",
+    "aliases": ["couscous"],
+    "category": "groceries",
+    "defaultUnit": "gram",
+    "keptInStock": true
+  },
+  {
+    "id": "quinoa",
+    "name": "Quinoa",
+    "aliases": [],
+    "category": "groceries",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "lentille",
+    "name": "Lentille",
+    "aliases": ["lentilles"],
+    "category": "groceries",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "pois-chiche",
+    "name": "Pois chiche",
+    "aliases": ["pois chiches"],
+    "category": "groceries",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "haricot-rouge",
+    "name": "Haricot rouge",
+    "aliases": ["haricots rouges"],
+    "category": "groceries",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "farine",
+    "name": "Farine",
+    "aliases": ["farine de blé"],
+    "category": "groceries",
+    "defaultUnit": "gram",
+    "keptInStock": true
+  },
+  {
+    "id": "sucre",
+    "name": "Sucre",
+    "aliases": ["sucre blanc"],
+    "category": "groceries",
+    "defaultUnit": "gram",
+    "keptInStock": true
+  },
+  {
+    "id": "sel",
+    "name": "Sel",
+    "aliases": ["sel fin", "gros sel"],
+    "category": "groceries",
+    "defaultUnit": "gram",
+    "keptInStock": true
+  },
+  {
+    "id": "poivre",
+    "name": "Poivre",
+    "aliases": ["poivre noir"],
+    "category": "groceries",
+    "defaultUnit": "gram",
+    "keptInStock": true
+  },
+  {
+    "id": "huile-olive",
+    "name": "Huile d'olive",
+    "aliases": ["huile olive"],
+    "category": "groceries",
+    "defaultUnit": "milliliter",
+    "keptInStock": true
+  },
+  {
+    "id": "huile-tournesol",
+    "name": "Huile de tournesol",
+    "aliases": ["huile neutre", "huile"],
+    "category": "groceries",
+    "defaultUnit": "milliliter",
+    "keptInStock": true
+  },
+  {
+    "id": "vinaigre",
+    "name": "Vinaigre",
+    "aliases": ["vinaigre de vin", "vinaigre balsamique"],
+    "category": "groceries",
+    "defaultUnit": "milliliter",
+    "keptInStock": true
+  },
+  {
+    "id": "moutarde",
+    "name": "Moutarde",
+    "aliases": ["moutarde de Dijon"],
+    "category": "groceries",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "mayonnaise",
+    "name": "Mayonnaise",
+    "aliases": ["mayo"],
+    "category": "groceries",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "ketchup",
+    "name": "Ketchup",
+    "aliases": [],
+    "category": "groceries",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "sauce-soja",
+    "name": "Sauce soja",
+    "aliases": ["sauce de soja"],
+    "category": "groceries",
+    "defaultUnit": "milliliter"
+  },
+  {
+    "id": "sauce-tomate",
+    "name": "Sauce tomate",
+    "aliases": ["sauce tomate aux poivrons"],
+    "category": "groceries",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "concentre-tomate",
+    "name": "Concentré de tomate",
+    "aliases": ["concentré tomate"],
+    "category": "groceries",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "tomate-conserve",
+    "name": "Tomates concassées",
+    "aliases": ["tomate en boîte", "pulpe de tomate"],
+    "category": "groceries",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "ananas-conserve",
+    "name": "Ananas en boîte",
+    "aliases": ["ananas en boite", "ananas conserve"],
+    "category": "groceries",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "lait-coco",
+    "name": "Lait de coco",
+    "aliases": ["crème de coco"],
+    "category": "groceries",
+    "defaultUnit": "milliliter"
+  },
+  {
+    "id": "bouillon",
+    "name": "Bouillon cube",
+    "aliases": ["cube de bouillon", "bouillon"],
+    "category": "groceries",
+    "defaultUnit": "piece",
+    "keptInStock": true
+  },
+  {
+    "id": "curry",
+    "name": "Curry",
+    "aliases": ["poudre de curry"],
+    "category": "groceries",
+    "defaultUnit": "gram",
+    "keptInStock": true
+  },
+  {
+    "id": "paprika",
+    "name": "Paprika",
+    "aliases": [],
+    "category": "groceries",
+    "defaultUnit": "gram",
+    "keptInStock": true
+  },
+  {
+    "id": "cumin",
+    "name": "Cumin",
+    "aliases": [],
+    "category": "groceries",
+    "defaultUnit": "gram",
+    "keptInStock": true
+  },
+  {
+    "id": "herbes-provence",
+    "name": "Herbes de Provence",
+    "aliases": ["herbes provençales"],
+    "category": "groceries",
+    "defaultUnit": "gram",
+    "keptInStock": true
+  },
+  {
+    "id": "cornichon",
+    "name": "Cornichon",
+    "aliases": ["cornichons"],
+    "category": "groceries",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "olive",
+    "name": "Olive",
+    "aliases": ["olives", "olives vertes", "olives noires"],
+    "category": "groceries",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "chips",
+    "name": "Chips",
+    "aliases": ["chips paysannes", "chips oignons", "chips fromage"],
+    "category": "groceries",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "pop-corn",
+    "name": "Pop-corn",
+    "aliases": ["pop corn", "pop corn caramélisé", "pop-corn caramélisé"],
+    "category": "groceries",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "noix-cajou",
+    "name": "Noix de cajou",
+    "aliases": ["cajou"],
+    "category": "groceries",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "pistache",
+    "name": "Pistache",
+    "aliases": ["pistaches", "pistaches grillées"],
+    "category": "groceries",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "noix",
+    "name": "Noix",
+    "aliases": ["cerneaux de noix"],
+    "category": "groceries",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "datte",
+    "name": "Datte",
+    "aliases": ["dattes", "dattes Deglet Nour"],
+    "category": "groceries",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "fruits-secs",
+    "name": "Mélange de fruits secs",
+    "aliases": ["mélange noix de cajou et cranberries"],
+    "category": "groceries",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "cafe",
+    "name": "Café",
+    "aliases": ["café moulu", "dosettes café"],
+    "category": "groceries",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "the",
+    "name": "Thé",
+    "aliases": ["thé noir", "thé vert"],
+    "category": "groceries",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "the-glace",
+    "name": "Thé glacé",
+    "aliases": ["ice tea", "thé glacé pêche"],
+    "category": "groceries",
+    "defaultUnit": "liter"
+  },
+  {
+    "id": "jus-fruit",
+    "name": "Jus de fruit",
+    "aliases": ["jus", "jus de pomme", "boisson à la pomme"],
+    "category": "groceries",
+    "defaultUnit": "liter"
+  },
+  {
+    "id": "eau",
+    "name": "Eau",
+    "aliases": ["eau minérale", "eau gazeuse"],
+    "category": "groceries",
+    "defaultUnit": "liter"
+  },
+  {
+    "id": "biere",
+    "name": "Bière",
+    "aliases": ["bière blonde"],
+    "category": "groceries",
+    "defaultUnit": "liter"
+  },
+  {
+    "id": "pain",
+    "name": "Pain",
+    "aliases": ["baguette"],
+    "category": "bakery",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "pain-complet",
+    "name": "Pain complet",
+    "aliases": [],
+    "category": "bakery",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "pain-mie",
+    "name": "Pain de mie",
+    "aliases": ["pain de mie aux 7 céréales"],
+    "category": "bakery",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "tortilla",
+    "name": "Tortilla de blé",
+    "aliases": ["wrap", "galette de blé"],
+    "category": "bakery",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "pate-pizza",
+    "name": "Pâte à pizza",
+    "aliases": ["pate a pizza"],
+    "category": "bakery",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "feuillete-chevre-tomate",
+    "name": "Feuilleté chèvre tomate",
+    "aliases": ["feuilleté au chèvre et tomate", "feuillete chevre tomate"],
+    "category": "bakery",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "pizza-surgelee",
+    "name": "Pizza surgelée",
+    "aliases": ["pizza congelée", "pizza 4 fromages", "pizza cuite sur pierre"],
+    "category": "frozen",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "frites-surgelees",
+    "name": "Frites surgelées",
+    "aliases": ["frites congelées"],
+    "category": "frozen",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "legumes-surgeles",
+    "name": "Légumes surgelés",
+    "aliases": ["mélange de légumes surgelés"],
+    "category": "frozen",
+    "defaultUnit": "gram"
+  },
+  {
+    "id": "glace",
+    "name": "Glace",
+    "aliases": ["bac de glace", "glace à la fraise", "mini mix classic"],
+    "category": "frozen",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "sorbet",
+    "name": "Sorbet",
+    "aliases": ["bac de sorbet"],
+    "category": "frozen",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "liquide-vaisselle",
+    "name": "Liquide vaisselle",
+    "aliases": ["produit vaisselle"],
+    "category": "cleaning",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "lessive",
+    "name": "Lessive",
+    "aliases": ["produit lessive", "lessive liquide"],
+    "category": "cleaning",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "adoucissant",
+    "name": "Adoucissant",
+    "aliases": ["assouplissant"],
+    "category": "cleaning",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "nettoyant-sol",
+    "name": "Nettoyant pour le sol",
+    "aliases": ["produit sol"],
+    "category": "cleaning",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "eponge",
+    "name": "Éponge",
+    "aliases": ["éponges"],
+    "category": "cleaning",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "sac-poubelle",
+    "name": "Sac poubelle",
+    "aliases": ["sacs poubelle"],
+    "category": "cleaning",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "papier-cuisson",
+    "name": "Papier cuisson",
+    "aliases": ["papier sulfurisé", "papier sulfurise"],
+    "category": "cleaning",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "papier-toilette",
+    "name": "Papier toilette",
+    "aliases": ["papier wc"],
+    "category": "hygiene",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "shampooing",
+    "name": "Shampooing",
+    "aliases": ["shampoing"],
+    "category": "hygiene",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "gel-douche",
+    "name": "Gel douche",
+    "aliases": ["gel de douche"],
+    "category": "hygiene",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "savon",
+    "name": "Savon",
+    "aliases": ["savon mains", "savon pour les mains"],
+    "category": "hygiene",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "dentifrice",
+    "name": "Dentifrice",
+    "aliases": ["pâte dentifrice"],
+    "category": "hygiene",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "brosse-dents",
+    "name": "Brosse à dents",
+    "aliases": ["brosses à dents", "brosse a dents"],
+    "category": "hygiene",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "deodorant",
+    "name": "Déodorant",
+    "aliases": ["déodorant"],
+    "category": "hygiene",
+    "defaultUnit": "piece"
+  },
+  {
+    "id": "lait-solaire",
+    "name": "Lait solaire",
+    "aliases": ["crème solaire", "creme solaire"],
+    "category": "hygiene",
+    "defaultUnit": "piece"
+  }
+]
